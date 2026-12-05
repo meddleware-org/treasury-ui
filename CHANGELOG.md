@@ -7,6 +7,15 @@ Releases before 0.0.18 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.0.34] - 2026-12-05
+
+### Added
+- The footer carries the trading disclosure a company's website must show ("Meddleware is a trading name of Meddleware Ltd, registered in
+  England and Wales, company no. 17599393. Registered office: …" and a contact address), from `AppToolShell` in `@meddleware/ui` 0.1.48.
+
+### Changed
+- `@meddleware/ui` ^0.1.48 and `@meddleware/design-tokens` ^0.1.15.
+
 ## [0.0.33] - 2026-11-27
 
 
