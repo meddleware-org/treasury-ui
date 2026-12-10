@@ -12,7 +12,7 @@ import { errorMessage } from '@meddleware/web-utils'
 export class NotDeployedError extends Error {
   // The network the error is about, so the words can name it.
   readonly network: string
-  // Build the error for `network`.
+  /** Build the error for `network`. */
   constructor(network: string) {
     // The message is for the developer; a person reads `notAvailableOn`.
     super(`no access_gate deployment recorded for ${network}`)

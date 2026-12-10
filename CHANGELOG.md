@@ -7,6 +7,8 @@ Releases before 0.0.18 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.0.35] - 2026-12-10
+
 ## [0.0.34] - 2026-12-05
 
 ### Added
